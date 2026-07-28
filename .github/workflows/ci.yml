@@ -6,7 +6,7 @@
 #   Every push or pull request to main triggers:
 #   1. Fresh Ubuntu 22.04 VM
 #   2. Python 3.11 + C++20 + CMake + Ninja + Google Test + pybind11
-#   3. 408 Python tests (pytest) including property-based tests
+#   3. 419 Python tests (pytest) including property-based tests
 #   4. mypy strict type checking (full python/ tree)
 #   5. ruff lint (full python/ tree)
 #   6. All Week 2-4 examples
@@ -35,7 +35,7 @@ jobs:
   # JOB 1: Python tests + static analysis
   # ===========================================================================
   python-tests:
-    name: Python Tests (408 pytest + mypy + ruff)
+    name: Python Tests (419 pytest + mypy + ruff)
     runs-on: ubuntu-22.04
 
     steps:
@@ -83,7 +83,7 @@ jobs:
           cmake --build cpp/build
           ls -la cpp/build/probos_cpp*.so
 
-      - name: Run pytest (408 tests, including C++ bindings)
+      - name: Run pytest (419 tests, including C++ bindings)
         run: |
           python -m pytest python/tests/ -v --tb=short --no-header
           echo "pytest exit: $?"
@@ -255,7 +255,7 @@ jobs:
   # JOB 4: Full integration (RunTests.sh equivalent)
   # ===========================================================================
   integration:
-    name: Full Integration (408 Python + 5 C++ executables)
+    name: Full Integration (419 Python + 5 C++ executables)
     runs-on: ubuntu-22.04
     needs: [ python-tests, cpp-tests ]
 
@@ -333,7 +333,7 @@ jobs:
           echo "  PROBOS CI -- ALL JOBS PASSED"
           echo "  Month 1 : Distribution, Model, MC, Sobol, Provenance, PDSL"
           echo "  Month 2 : ParticleFilter, pybind11 bindings"
-          echo "  Total   : 408 Python + 5 C++ test executables"
+          echo "  Total   : 419 Python + 5 C++ test executables"
           echo "  mypy    : 0 errors (full python/ tree)"
           echo "  ruff    : 0 warnings (full python/ tree)"
           echo "  Coverage: >=85% on python/src + python/pdsl"

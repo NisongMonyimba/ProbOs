@@ -513,7 +513,6 @@ pip-audit: 0 known CVEs
 | Publication | Deferred to Year 2 (see `docs/monthly_plans/overall/main.tex`) |
 
 ---
-
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) for full terms.

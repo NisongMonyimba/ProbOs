@@ -305,7 +305,6 @@ branches within the same `forward_batch()` call, not just "it compiles").
 Pipeline: `grammar.lark -> parser.py -> ast_nodes.py -> codegen.py -> compiler.py`.
 
 ### GPU Kernel Path (Month 3 Week 10) — Honestly Benchmarked
-
 `GPUMonteCarloEngine` (CuPy + kernel fusion) was built and honestly
 benchmarked against CPU/C++. Kernel fusion genuinely improved GPU
 performance (up to 7.6x faster at small N), and GPU now beats plain

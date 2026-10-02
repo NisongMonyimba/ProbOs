@@ -22,7 +22,6 @@
 [Roadmap](#roadmap)
 
 </div>
-
 ---
 
 ## What is ProbOS?

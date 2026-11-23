@@ -12,7 +12,6 @@
 **Uncertainty is a first-class data type.**
 
 *A probabilistic execution runtime built one week at a time.*
-
 [**Try the Live Demo**](https://nisongmonyimba.github.io/ProbOs/) •
 [What is ProbOS?](#what-is-probos) •
 [Quick Start](#quick-start) •

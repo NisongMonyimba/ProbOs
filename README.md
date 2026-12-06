@@ -10,7 +10,6 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20it%20now-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nisongmonyimba.github.io/ProbOs/)
 
 **Uncertainty is a first-class data type.**
-
 *A probabilistic execution runtime built one week at a time.*
 [**Try the Live Demo**](https://nisongmonyimba.github.io/ProbOs/) •
 [What is ProbOS?](#what-is-probos) •
@@ -24,7 +23,6 @@
 ---
 
 ## What is ProbOS?
-
 Most software treats uncertainty as an afterthought — a special case handled
 after the real computation is done. **ProbOS treats uncertainty as the default.**
 
@@ -40,7 +38,6 @@ The analogy with a classical operating system is precise:
 | Kernel | `Distribution`/`Model` ABCs + C++/OpenMP engine (pybind11-bound) |
 
 ### Why does this matter?
-
 A deterministic battery simulation uses **one** value for activation energy.
 ProbOS simulates **5,000 batteries simultaneously** and finds that the
 worst-case (P05) battery decomposes **11.6x faster** than the mean.

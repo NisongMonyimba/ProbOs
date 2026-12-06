@@ -1,5 +1,4 @@
 # ProbOS Quality Standards
-
 Permanent reference for what "done" means before starting any new week's
 work. `pre_week_audit.sh` automates as much of this as possible;
 sections marked MANUAL require a human pass.
@@ -10,7 +9,6 @@ This document is the single source of truth for standards. When
 ---
 
 ## Philosophy
-
 Checks earn their place by catching real bugs cheaply and repeatably.
 A checklist nobody reads is worse than a short one people trust. Add a
 check when a real problem happened once and the check would have caught

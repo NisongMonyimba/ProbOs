@@ -1,5 +1,4 @@
 # ProbOS — A Probabilistic Execution Runtime
-
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -511,7 +510,6 @@ pip-audit: 0 known CVEs
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) for full terms.
-
 ---
 
 <div align="center">

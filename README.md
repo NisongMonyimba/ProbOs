@@ -493,11 +493,10 @@ pip-audit: 0 known CVEs
 ---
 
 ## Project Information
-
 | Item | Detail |
 |------|--------|
 | Author | Nisong Monyimba |
-| Organisation | Reality Computing Corporation |
+| Organisation | |
 | Started | June 2026 |
 | License | Apache-2.0 |
 | Languages | Python 3.11 + C++20 |
